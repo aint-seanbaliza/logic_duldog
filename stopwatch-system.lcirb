@@ -1,0 +1,9077 @@
+{
+  "format": "lcir.board",
+  "formatVersion": 16,
+  "id": "logic-stopwatch-system",
+  "name": "Stopwatch system",
+  "components": [
+    {
+      "id": "vcc",
+      "kind": "vcc",
+      "pos": {
+        "x": 160,
+        "y": 16
+      }
+    },
+    {
+      "id": "gnd",
+      "kind": "gnd",
+      "pos": {
+        "x": 288,
+        "y": 40
+      }
+    },
+    {
+      "id": "nl3",
+      "kind": "netlabel",
+      "pos": {
+        "x": 208,
+        "y": 56
+      },
+      "label": "VCC"
+    },
+    {
+      "id": "nl4",
+      "kind": "netlabel",
+      "pos": {
+        "x": 336,
+        "y": 16
+      },
+      "label": "GND"
+    },
+    {
+      "id": "clk",
+      "kind": "timer555",
+      "pos": {
+        "x": 232,
+        "y": 160
+      },
+      "label": "CLOCK",
+      "params": {
+        "mode": "astable",
+        "r1": 1000,
+        "r2": 68000,
+        "c": 0.00001
+      }
+    },
+    {
+      "id": "nl6",
+      "kind": "netlabel",
+      "pos": {
+        "x": 504,
+        "y": 192
+      },
+      "label": "CLK"
+    },
+    {
+      "id": "nl7",
+      "kind": "netlabel",
+      "pos": {
+        "x": 160,
+        "y": 192
+      },
+      "label": "VCC",
+      "mirror": true
+    },
+    {
+      "id": "reset",
+      "kind": "button",
+      "pos": {
+        "x": 296,
+        "y": 360
+      },
+      "label": "RESET",
+      "params": {
+        "toGround": true,
+        "bounce": true
+      }
+    },
+    {
+      "id": "pu_reset",
+      "kind": "pullup",
+      "pos": {
+        "x": 360,
+        "y": 312
+      }
+    },
+    {
+      "id": "nl10",
+      "kind": "netlabel",
+      "pos": {
+        "x": 408,
+        "y": 368
+      },
+      "label": "RST_N"
+    },
+    {
+      "id": "in_start",
+      "kind": "button",
+      "pos": {
+        "x": 296,
+        "y": 432
+      },
+      "label": "START",
+      "params": {
+        "toGround": true,
+        "bounce": true
+      }
+    },
+    {
+      "id": "pu_in_start",
+      "kind": "pullup",
+      "pos": {
+        "x": 360,
+        "y": 384
+      }
+    },
+    {
+      "id": "nl13",
+      "kind": "netlabel",
+      "pos": {
+        "x": 408,
+        "y": 440
+      },
+      "label": "START_N"
+    },
+    {
+      "id": "in_clr",
+      "kind": "button",
+      "pos": {
+        "x": 296,
+        "y": 504
+      },
+      "label": "CLR",
+      "params": {
+        "toGround": true,
+        "bounce": true
+      }
+    },
+    {
+      "id": "pu_in_clr",
+      "kind": "pullup",
+      "pos": {
+        "x": 360,
+        "y": 456
+      }
+    },
+    {
+      "id": "nl16",
+      "kind": "netlabel",
+      "pos": {
+        "x": 408,
+        "y": 512
+      },
+      "label": "CLR_N"
+    },
+    {
+      "id": "inputs",
+      "kind": "chip",
+      "pos": {
+        "x": 488,
+        "y": 40
+      },
+      "defId": "logic-stopwatch-inputs",
+      "label": "Stopwatch Inputs"
+    },
+    {
+      "id": "nl18",
+      "kind": "netlabel",
+      "pos": {
+        "x": 408,
+        "y": 72
+      },
+      "label": "CLK",
+      "mirror": true
+    },
+    {
+      "id": "nl19",
+      "kind": "netlabel",
+      "pos": {
+        "x": 392,
+        "y": 88
+      },
+      "label": "RST_N",
+      "mirror": true
+    },
+    {
+      "id": "nl20",
+      "kind": "netlabel",
+      "pos": {
+        "x": 376,
+        "y": 104
+      },
+      "label": "START_N",
+      "mirror": true
+    },
+    {
+      "id": "nl21",
+      "kind": "netlabel",
+      "pos": {
+        "x": 712,
+        "y": 72
+      },
+      "label": "E_START"
+    },
+    {
+      "id": "status",
+      "kind": "chip",
+      "pos": {
+        "x": 800,
+        "y": 88
+      },
+      "defId": "logic-stopwatch-status",
+      "label": "Stopwatch Status"
+    },
+    {
+      "id": "nl23",
+      "kind": "netlabel",
+      "pos": {
+        "x": 728,
+        "y": 120
+      },
+      "label": "C3",
+      "mirror": true
+    },
+    {
+      "id": "nl24",
+      "kind": "netlabel",
+      "pos": {
+        "x": 728,
+        "y": 136
+      },
+      "label": "C2",
+      "mirror": true
+    },
+    {
+      "id": "nl25",
+      "kind": "netlabel",
+      "pos": {
+        "x": 728,
+        "y": 152
+      },
+      "label": "C1",
+      "mirror": true
+    },
+    {
+      "id": "nl26",
+      "kind": "netlabel",
+      "pos": {
+        "x": 728,
+        "y": 168
+      },
+      "label": "C0",
+      "mirror": true
+    },
+    {
+      "id": "nl27",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1024,
+        "y": 120
+      },
+      "label": "NINE_N"
+    },
+    {
+      "id": "nl28",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1024,
+        "y": 136
+      },
+      "label": "NINE"
+    },
+    {
+      "id": "state",
+      "kind": "chip",
+      "pos": {
+        "x": 1176,
+        "y": 0
+      },
+      "defId": "logic-stopwatch-state",
+      "label": "Stopwatch State"
+    },
+    {
+      "id": "nl30",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1096,
+        "y": 32
+      },
+      "label": "CLK",
+      "mirror": true
+    },
+    {
+      "id": "nl31",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1080,
+        "y": 48
+      },
+      "label": "RST_N",
+      "mirror": true
+    },
+    {
+      "id": "nl32",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1064,
+        "y": 64
+      },
+      "label": "E_START",
+      "mirror": true
+    },
+    {
+      "id": "nl33",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1088,
+        "y": 80
+      },
+      "label": "NINE",
+      "mirror": true
+    },
+    {
+      "id": "nl34",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1392,
+        "y": 32
+      },
+      "label": "R"
+    },
+    {
+      "id": "nl35",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1392,
+        "y": 48
+      },
+      "label": "R_N"
+    },
+    {
+      "id": "outputs",
+      "kind": "chip",
+      "pos": {
+        "x": 1464,
+        "y": 96
+      },
+      "defId": "logic-stopwatch-outputs",
+      "label": "Stopwatch Outputs"
+    },
+    {
+      "id": "nl37",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1400,
+        "y": 128
+      },
+      "label": "R",
+      "mirror": true
+    },
+    {
+      "id": "nl38",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1384,
+        "y": 144
+      },
+      "label": "R_N",
+      "mirror": true
+    },
+    {
+      "id": "nl39",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1376,
+        "y": 160
+      },
+      "label": "NINE",
+      "mirror": true
+    },
+    {
+      "id": "nl40",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1360,
+        "y": 176
+      },
+      "label": "NINE_N",
+      "mirror": true
+    },
+    {
+      "id": "nl41",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1368,
+        "y": 192
+      },
+      "label": "CLR_N",
+      "mirror": true
+    },
+    {
+      "id": "nl42",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1704,
+        "y": 128
+      },
+      "label": "UP"
+    },
+    {
+      "id": "nl43",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1704,
+        "y": 144
+      },
+      "label": "DN"
+    },
+    {
+      "id": "nl44",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1704,
+        "y": 160
+      },
+      "label": "LOAD"
+    },
+    {
+      "id": "nl45",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1704,
+        "y": 176
+      },
+      "label": "CLEAR"
+    },
+    {
+      "id": "nl46",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1704,
+        "y": 192
+      },
+      "label": "RUNNING_N"
+    },
+    {
+      "id": "nl47",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1704,
+        "y": 208
+      },
+      "label": "MAX_N"
+    },
+    {
+      "id": "datapath",
+      "kind": "chip",
+      "pos": {
+        "x": 1200,
+        "y": 280
+      },
+      "defId": "logic-stopwatch-datapath",
+      "label": "Stopwatch Datapath"
+    },
+    {
+      "id": "nl49",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1120,
+        "y": 312
+      },
+      "label": "CLK",
+      "mirror": true
+    },
+    {
+      "id": "nl50",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1104,
+        "y": 328
+      },
+      "label": "RST_N",
+      "mirror": true
+    },
+    {
+      "id": "nl51",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1128,
+        "y": 344
+      },
+      "label": "UP",
+      "mirror": true
+    },
+    {
+      "id": "nl52",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1128,
+        "y": 360
+      },
+      "label": "DN",
+      "mirror": true
+    },
+    {
+      "id": "nl53",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1112,
+        "y": 376
+      },
+      "label": "LOAD",
+      "mirror": true
+    },
+    {
+      "id": "nl54",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1104,
+        "y": 392
+      },
+      "label": "CLEAR",
+      "mirror": true
+    },
+    {
+      "id": "nl55",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1448,
+        "y": 312
+      },
+      "label": "C0"
+    },
+    {
+      "id": "nl56",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1448,
+        "y": 328
+      },
+      "label": "C1"
+    },
+    {
+      "id": "nl57",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1448,
+        "y": 344
+      },
+      "label": "C2"
+    },
+    {
+      "id": "nl58",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1448,
+        "y": 360
+      },
+      "label": "C3"
+    },
+    {
+      "id": "nl59",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1448,
+        "y": 376
+      },
+      "label": "a"
+    },
+    {
+      "id": "nl60",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1448,
+        "y": 392
+      },
+      "label": "b"
+    },
+    {
+      "id": "nl61",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1448,
+        "y": 408
+      },
+      "label": "c"
+    },
+    {
+      "id": "nl62",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1448,
+        "y": 424
+      },
+      "label": "d"
+    },
+    {
+      "id": "nl63",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1448,
+        "y": 440
+      },
+      "label": "e"
+    },
+    {
+      "id": "nl64",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1448,
+        "y": 456
+      },
+      "label": "f"
+    },
+    {
+      "id": "nl65",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1448,
+        "y": 472
+      },
+      "label": "g"
+    },
+    {
+      "id": "led_RUNNING",
+      "kind": "led",
+      "pos": {
+        "x": 672,
+        "y": 376
+      },
+      "label": "RUNNING",
+      "params": {
+        "activeLow": true
+      }
+    },
+    {
+      "id": "nl67",
+      "kind": "netlabel",
+      "pos": {
+        "x": 560,
+        "y": 392
+      },
+      "label": "RUNNING_N",
+      "mirror": true
+    },
+    {
+      "id": "led_MAX",
+      "kind": "led",
+      "pos": {
+        "x": 728,
+        "y": 280
+      },
+      "label": "MAX",
+      "params": {
+        "activeLow": true
+      }
+    },
+    {
+      "id": "nl69",
+      "kind": "netlabel",
+      "pos": {
+        "x": 648,
+        "y": 296
+      },
+      "label": "MAX_N",
+      "mirror": true
+    },
+    {
+      "id": "disp",
+      "kind": "sevenseg",
+      "pos": {
+        "x": 928,
+        "y": 376
+      },
+      "label": "DISPLAY",
+      "params": {
+        "common": "anode",
+        "color": "red"
+      }
+    },
+    {
+      "id": "nl71",
+      "kind": "netlabel",
+      "pos": {
+        "x": 864,
+        "y": 384
+      },
+      "label": "a",
+      "mirror": true
+    },
+    {
+      "id": "nl72",
+      "kind": "netlabel",
+      "pos": {
+        "x": 864,
+        "y": 400
+      },
+      "label": "b",
+      "mirror": true
+    },
+    {
+      "id": "nl73",
+      "kind": "netlabel",
+      "pos": {
+        "x": 864,
+        "y": 416
+      },
+      "label": "c",
+      "mirror": true
+    },
+    {
+      "id": "nl74",
+      "kind": "netlabel",
+      "pos": {
+        "x": 864,
+        "y": 432
+      },
+      "label": "d",
+      "mirror": true
+    },
+    {
+      "id": "nl75",
+      "kind": "netlabel",
+      "pos": {
+        "x": 864,
+        "y": 448
+      },
+      "label": "e",
+      "mirror": true
+    },
+    {
+      "id": "nl76",
+      "kind": "netlabel",
+      "pos": {
+        "x": 864,
+        "y": 464
+      },
+      "label": "f",
+      "mirror": true
+    },
+    {
+      "id": "nl77",
+      "kind": "netlabel",
+      "pos": {
+        "x": 864,
+        "y": 480
+      },
+      "label": "g",
+      "mirror": true
+    },
+    {
+      "id": "nl78",
+      "kind": "netlabel",
+      "pos": {
+        "x": 952,
+        "y": 328
+      },
+      "label": "VCC"
+    },
+    {
+      "id": "netlabel169",
+      "kind": "netlabel",
+      "pos": {
+        "x": 1112,
+        "y": 408
+      },
+      "rot": 180,
+      "label": "NINE"
+    }
+  ],
+  "wires": [
+    {
+      "id": "w1",
+      "a": {
+        "kind": "pin",
+        "component": "vcc",
+        "pin": "p"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl3",
+        "pin": "a"
+      },
+      "points": [
+        {
+          "x": 176,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "a": {
+        "kind": "pin",
+        "component": "clk",
+        "pin": "out"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl6",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w4",
+      "a": {
+        "kind": "pin",
+        "component": "clk",
+        "pin": "reset"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl7",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w5",
+      "a": {
+        "kind": "pin",
+        "component": "reset",
+        "pin": "y"
+      },
+      "b": {
+        "kind": "junction",
+        "junction": "j1"
+      },
+      "points": []
+    },
+    {
+      "id": "w6",
+      "a": {
+        "kind": "pin",
+        "component": "pu_reset",
+        "pin": "p"
+      },
+      "b": {
+        "kind": "junction",
+        "junction": "j1"
+      },
+      "points": []
+    },
+    {
+      "id": "w7",
+      "a": {
+        "kind": "junction",
+        "junction": "j1"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl10",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w8",
+      "a": {
+        "kind": "pin",
+        "component": "in_start",
+        "pin": "y"
+      },
+      "b": {
+        "kind": "junction",
+        "junction": "j2"
+      },
+      "points": []
+    },
+    {
+      "id": "w9",
+      "a": {
+        "kind": "pin",
+        "component": "pu_in_start",
+        "pin": "p"
+      },
+      "b": {
+        "kind": "junction",
+        "junction": "j2"
+      },
+      "points": []
+    },
+    {
+      "id": "w10",
+      "a": {
+        "kind": "junction",
+        "junction": "j2"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl13",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w11",
+      "a": {
+        "kind": "pin",
+        "component": "in_clr",
+        "pin": "y"
+      },
+      "b": {
+        "kind": "junction",
+        "junction": "j3"
+      },
+      "points": []
+    },
+    {
+      "id": "w12",
+      "a": {
+        "kind": "pin",
+        "component": "pu_in_clr",
+        "pin": "p"
+      },
+      "b": {
+        "kind": "junction",
+        "junction": "j3"
+      },
+      "points": []
+    },
+    {
+      "id": "w13",
+      "a": {
+        "kind": "junction",
+        "junction": "j3"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl16",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w14",
+      "a": {
+        "kind": "pin",
+        "component": "inputs",
+        "pin": "CLK"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl18",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w15",
+      "a": {
+        "kind": "pin",
+        "component": "inputs",
+        "pin": "RST_N"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl19",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w16",
+      "a": {
+        "kind": "pin",
+        "component": "inputs",
+        "pin": "START_N"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl20",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w17",
+      "a": {
+        "kind": "pin",
+        "component": "inputs",
+        "pin": "E_START"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl21",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w18",
+      "a": {
+        "kind": "pin",
+        "component": "status",
+        "pin": "C3"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl23",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w19",
+      "a": {
+        "kind": "pin",
+        "component": "status",
+        "pin": "C2"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl24",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w20",
+      "a": {
+        "kind": "pin",
+        "component": "status",
+        "pin": "C1"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl25",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w21",
+      "a": {
+        "kind": "pin",
+        "component": "status",
+        "pin": "C0"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl26",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w22",
+      "a": {
+        "kind": "pin",
+        "component": "status",
+        "pin": "NINE_N"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl27",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w24",
+      "a": {
+        "kind": "pin",
+        "component": "state",
+        "pin": "CLK"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl30",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w25",
+      "a": {
+        "kind": "pin",
+        "component": "state",
+        "pin": "RST_N"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl31",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w26",
+      "a": {
+        "kind": "pin",
+        "component": "state",
+        "pin": "E_START"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl32",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w27",
+      "a": {
+        "kind": "pin",
+        "component": "state",
+        "pin": "NINE"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl33",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w28",
+      "a": {
+        "kind": "pin",
+        "component": "state",
+        "pin": "R"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl34",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w29",
+      "a": {
+        "kind": "pin",
+        "component": "state",
+        "pin": "R_N"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl35",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w30",
+      "a": {
+        "kind": "pin",
+        "component": "outputs",
+        "pin": "R"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl37",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w31",
+      "a": {
+        "kind": "pin",
+        "component": "outputs",
+        "pin": "R_N"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl38",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w32",
+      "a": {
+        "kind": "pin",
+        "component": "outputs",
+        "pin": "NINE"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl39",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w33",
+      "a": {
+        "kind": "pin",
+        "component": "outputs",
+        "pin": "NINE_N"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl40",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w34",
+      "a": {
+        "kind": "pin",
+        "component": "outputs",
+        "pin": "CLR_N"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl41",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w35",
+      "a": {
+        "kind": "pin",
+        "component": "outputs",
+        "pin": "UP"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl42",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w36",
+      "a": {
+        "kind": "pin",
+        "component": "outputs",
+        "pin": "DN"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl43",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w37",
+      "a": {
+        "kind": "pin",
+        "component": "outputs",
+        "pin": "LOAD"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl44",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w38",
+      "a": {
+        "kind": "pin",
+        "component": "outputs",
+        "pin": "CLEAR"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl45",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w39",
+      "a": {
+        "kind": "pin",
+        "component": "outputs",
+        "pin": "RUNNING_N"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl46",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w40",
+      "a": {
+        "kind": "pin",
+        "component": "outputs",
+        "pin": "MAX_N"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl47",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w41",
+      "a": {
+        "kind": "pin",
+        "component": "datapath",
+        "pin": "CLK"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl49",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w42",
+      "a": {
+        "kind": "pin",
+        "component": "datapath",
+        "pin": "RST_N"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl50",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w43",
+      "a": {
+        "kind": "pin",
+        "component": "datapath",
+        "pin": "UP"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl51",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w44",
+      "a": {
+        "kind": "pin",
+        "component": "datapath",
+        "pin": "DN"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl52",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w45",
+      "a": {
+        "kind": "pin",
+        "component": "datapath",
+        "pin": "LOAD"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl53",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w46",
+      "a": {
+        "kind": "pin",
+        "component": "datapath",
+        "pin": "CLEAR"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl54",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w47",
+      "a": {
+        "kind": "pin",
+        "component": "datapath",
+        "pin": "C0"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl55",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w48",
+      "a": {
+        "kind": "pin",
+        "component": "datapath",
+        "pin": "C1"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl56",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w49",
+      "a": {
+        "kind": "pin",
+        "component": "datapath",
+        "pin": "C2"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl57",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w50",
+      "a": {
+        "kind": "pin",
+        "component": "datapath",
+        "pin": "C3"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl58",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w51",
+      "a": {
+        "kind": "pin",
+        "component": "datapath",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl59",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w52",
+      "a": {
+        "kind": "pin",
+        "component": "datapath",
+        "pin": "b"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl60",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w53",
+      "a": {
+        "kind": "pin",
+        "component": "datapath",
+        "pin": "c"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl61",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w54",
+      "a": {
+        "kind": "pin",
+        "component": "datapath",
+        "pin": "d"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl62",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w55",
+      "a": {
+        "kind": "pin",
+        "component": "datapath",
+        "pin": "e"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl63",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w56",
+      "a": {
+        "kind": "pin",
+        "component": "datapath",
+        "pin": "f"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl64",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w57",
+      "a": {
+        "kind": "pin",
+        "component": "datapath",
+        "pin": "g"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl65",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w58",
+      "a": {
+        "kind": "pin",
+        "component": "led_RUNNING",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl67",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w59",
+      "a": {
+        "kind": "pin",
+        "component": "led_MAX",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl69",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w60",
+      "a": {
+        "kind": "pin",
+        "component": "disp",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl71",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w61",
+      "a": {
+        "kind": "pin",
+        "component": "disp",
+        "pin": "b"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl72",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w62",
+      "a": {
+        "kind": "pin",
+        "component": "disp",
+        "pin": "c"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl73",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w63",
+      "a": {
+        "kind": "pin",
+        "component": "disp",
+        "pin": "d"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl74",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w64",
+      "a": {
+        "kind": "pin",
+        "component": "disp",
+        "pin": "e"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl75",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w65",
+      "a": {
+        "kind": "pin",
+        "component": "disp",
+        "pin": "f"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl76",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w66",
+      "a": {
+        "kind": "pin",
+        "component": "disp",
+        "pin": "g"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl77",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w67",
+      "a": {
+        "kind": "pin",
+        "component": "disp",
+        "pin": "com1"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl78",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w132",
+      "a": {
+        "kind": "pin",
+        "component": "nl28",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "status",
+        "pin": "NINE"
+      },
+      "points": []
+    },
+    {
+      "id": "w326",
+      "a": {
+        "kind": "pin",
+        "component": "gnd",
+        "pin": "p"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "nl4",
+        "pin": "a"
+      },
+      "points": []
+    },
+    {
+      "id": "w361",
+      "a": {
+        "kind": "pin",
+        "component": "netlabel169",
+        "pin": "a"
+      },
+      "b": {
+        "kind": "pin",
+        "component": "datapath",
+        "pin": "NINE"
+      },
+      "points": []
+    }
+  ],
+  "junctions": [
+    {
+      "id": "j1",
+      "pos": {
+        "x": 376,
+        "y": 376
+      }
+    },
+    {
+      "id": "j2",
+      "pos": {
+        "x": 376,
+        "y": 448
+      }
+    },
+    {
+      "id": "j3",
+      "pos": {
+        "x": 376,
+        "y": 520
+      }
+    }
+  ],
+  "probes": [],
+  "view": {
+    "x": 0,
+    "y": 0,
+    "zoom": 1
+  },
+  "timing": {
+    "mode": "ideal",
+    "datasheet": "typ",
+    "vendor": "ti"
+  },
+  "runSpeed": 1000000000000,
+  "challenge": {
+    "title": "Stopwatch: the whole system",
+    "brief": "The five block chips joined by port name, with the 555 clock, RESET, the buttons, the LEDs and the display already wired. Every run starts with RESET held.",
+    "allowed": [
+      "74LS00",
+      "74LS02",
+      "74LS04",
+      "74LS08",
+      "74LS32",
+      "74LS86",
+      "74LS74",
+      "74LS138",
+      "74LS139",
+      "74LS151",
+      "74LS153",
+      "74LS157",
+      "74LS283",
+      "74LS47",
+      "vcc",
+      "gnd",
+      "timer555",
+      "sevenseg"
+    ],
+    "required": [],
+    "tests": {
+      "clock": "CLK",
+      "steps": [
+        {
+          "press": "RESET",
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          },
+          "note": "reset"
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "RESET"
+          ],
+          "press": [
+            "START",
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 1
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 2
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 3
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 4
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 4
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 4
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 1
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 2
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 3
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 4
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 5
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 6
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 7
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START",
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 1
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START",
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 2
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 3
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 4
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 4
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 4
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 4
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START",
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 1
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 2
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 3
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 4
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 5
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 5
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 5
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 5
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 5
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 5
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 6
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 7
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 8
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 1
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 2
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 3
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 4
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 5
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 6
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 7
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 7
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 7
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 1
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START",
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 2
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 3
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 4
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 5
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 6
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 6
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 6
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 6
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 1
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 2
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 3
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 4
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 4
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 4
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 5
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 6
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 7
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 8
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START",
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 1
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 2
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START",
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 3
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START",
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 4
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 1
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 2
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 3
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 4
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 5
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 5
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 5
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 5
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 5
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 6
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 7
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 8
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 1
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 2
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 3
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 4
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 5
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 6
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 7
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 8
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START",
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 1,
+            "DISPLAY": 9
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 0,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "press": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 0
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "CLR"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 1
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 2
+          }
+        },
+        {
+          "ticks": 1,
+          "release": [
+            "START"
+          ],
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 3
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 4
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 5
+          }
+        },
+        {
+          "ticks": 1,
+          "expect": {
+            "RUNNING": 1,
+            "MAX": 0,
+            "DISPLAY": 6
+          }
+        }
+      ]
+    },
+    "fingerprint": "0fad7568157b41"
+  },
+  "chips": [
+    {
+      "format": "lcir.chip",
+      "formatVersion": 8,
+      "id": "logic-stopwatch-datapath",
+      "name": "Stopwatch Datapath",
+      "version": 2074,
+      "pins": [
+        {
+          "id": "pin-in_CLK",
+          "name": "CLK",
+          "dir": "in",
+          "width": 1,
+          "role": "clock",
+          "order": 0,
+          "boundComponent": "in_CLK"
+        },
+        {
+          "id": "pin-in_RST_N",
+          "name": "RST_N",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 1,
+          "boundComponent": "in_RST_N"
+        },
+        {
+          "id": "pin-in_UP",
+          "name": "UP",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 2,
+          "boundComponent": "in_UP"
+        },
+        {
+          "id": "pin-in_DN",
+          "name": "DN",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 3,
+          "boundComponent": "in_DN"
+        },
+        {
+          "id": "pin-in_LOAD",
+          "name": "LOAD",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 4,
+          "boundComponent": "in_LOAD"
+        },
+        {
+          "id": "pin-in_CLEAR",
+          "name": "CLEAR",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 5,
+          "boundComponent": "in_CLEAR"
+        },
+        {
+          "id": "pin-out_C0",
+          "name": "C0",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 0,
+          "boundComponent": "out_C0"
+        },
+        {
+          "id": "pin-out_C1",
+          "name": "C1",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 1,
+          "boundComponent": "out_C1"
+        },
+        {
+          "id": "pin-out_C2",
+          "name": "C2",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 2,
+          "boundComponent": "out_C2"
+        },
+        {
+          "id": "pin-out_C3",
+          "name": "C3",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 3,
+          "boundComponent": "out_C3"
+        },
+        {
+          "id": "pin-out_a",
+          "name": "a",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 4,
+          "boundComponent": "out_a"
+        },
+        {
+          "id": "pin-out_b",
+          "name": "b",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 5,
+          "boundComponent": "out_b"
+        },
+        {
+          "id": "pin-out_c",
+          "name": "c",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 6,
+          "boundComponent": "out_c"
+        },
+        {
+          "id": "pin-out_d",
+          "name": "d",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 7,
+          "boundComponent": "out_d"
+        },
+        {
+          "id": "pin-out_e",
+          "name": "e",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 8,
+          "boundComponent": "out_e"
+        },
+        {
+          "id": "pin-out_f",
+          "name": "f",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 9,
+          "boundComponent": "out_f"
+        },
+        {
+          "id": "pin-out_g",
+          "name": "g",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 10,
+          "boundComponent": "out_g"
+        },
+        {
+          "id": "pin-inport1",
+          "name": "NINE",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 6,
+          "boundComponent": "inport1"
+        }
+      ],
+      "components": [
+        {
+          "id": "vcc",
+          "kind": "vcc",
+          "pos": {
+            "x": 120,
+            "y": -56
+          }
+        },
+        {
+          "id": "gnd",
+          "kind": "gnd",
+          "pos": {
+            "x": 280,
+            "y": -24
+          }
+        },
+        {
+          "id": "in_CLK",
+          "kind": "inport",
+          "pos": {
+            "x": 64,
+            "y": 152
+          },
+          "label": "CLK"
+        },
+        {
+          "id": "in_RST_N",
+          "kind": "inport",
+          "pos": {
+            "x": 56,
+            "y": 200
+          },
+          "label": "RST_N"
+        },
+        {
+          "id": "in_UP",
+          "kind": "inport",
+          "pos": {
+            "x": 64,
+            "y": 248
+          },
+          "label": "UP"
+        },
+        {
+          "id": "in_DN",
+          "kind": "inport",
+          "pos": {
+            "x": 64,
+            "y": 296
+          },
+          "label": "DN"
+        },
+        {
+          "id": "in_LOAD",
+          "kind": "inport",
+          "pos": {
+            "x": 48,
+            "y": 344
+          },
+          "label": "LOAD"
+        },
+        {
+          "id": "in_CLEAR",
+          "kind": "inport",
+          "pos": {
+            "x": 32,
+            "y": 384
+          },
+          "label": "CLEAR"
+        },
+        {
+          "id": "out_C0",
+          "kind": "outport",
+          "pos": {
+            "x": 1416,
+            "y": 16
+          },
+          "label": "C0"
+        },
+        {
+          "id": "out_C1",
+          "kind": "outport",
+          "pos": {
+            "x": 1416,
+            "y": 64
+          },
+          "label": "C1"
+        },
+        {
+          "id": "out_C2",
+          "kind": "outport",
+          "pos": {
+            "x": 1416,
+            "y": 112
+          },
+          "label": "C2"
+        },
+        {
+          "id": "out_C3",
+          "kind": "outport",
+          "pos": {
+            "x": 1416,
+            "y": 160
+          },
+          "label": "C3"
+        },
+        {
+          "id": "out_a",
+          "kind": "outport",
+          "pos": {
+            "x": 1416,
+            "y": 208
+          },
+          "label": "a"
+        },
+        {
+          "id": "out_b",
+          "kind": "outport",
+          "pos": {
+            "x": 1416,
+            "y": 256
+          },
+          "label": "b"
+        },
+        {
+          "id": "out_c",
+          "kind": "outport",
+          "pos": {
+            "x": 1416,
+            "y": 304
+          },
+          "label": "c"
+        },
+        {
+          "id": "out_d",
+          "kind": "outport",
+          "pos": {
+            "x": 1416,
+            "y": 352
+          },
+          "label": "d"
+        },
+        {
+          "id": "out_e",
+          "kind": "outport",
+          "pos": {
+            "x": 1416,
+            "y": 400
+          },
+          "label": "e"
+        },
+        {
+          "id": "out_f",
+          "kind": "outport",
+          "pos": {
+            "x": 1416,
+            "y": 448
+          },
+          "label": "f"
+        },
+        {
+          "id": "out_g",
+          "kind": "outport",
+          "pos": {
+            "x": 1416,
+            "y": 496
+          },
+          "label": "g"
+        },
+        {
+          "id": "u8",
+          "kind": "chip",
+          "pos": {
+            "x": 352,
+            "y": 72
+          },
+          "defId": "74LS74",
+          "label": "U1"
+        },
+        {
+          "id": "u9",
+          "kind": "chip",
+          "pos": {
+            "x": 352,
+            "y": 280
+          },
+          "defId": "74LS74",
+          "label": "U2"
+        },
+        {
+          "id": "u12",
+          "kind": "chip",
+          "pos": {
+            "x": 968,
+            "y": 280
+          },
+          "defId": "74LS47",
+          "label": "U12"
+        },
+        {
+          "id": "74LS861",
+          "kind": "chip",
+          "defId": "74LS86",
+          "pos": {
+            "x": 656,
+            "y": 64
+          }
+        },
+        {
+          "id": "74LS001",
+          "kind": "chip",
+          "defId": "74LS00",
+          "pos": {
+            "x": 984,
+            "y": 64
+          }
+        },
+        {
+          "id": "netlabel58",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1104,
+            "y": 400
+          },
+          "label": "e"
+        },
+        {
+          "id": "netlabel59",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1104,
+            "y": 384
+          },
+          "label": "d"
+        },
+        {
+          "id": "netlabel60",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1104,
+            "y": 368
+          },
+          "label": "c"
+        },
+        {
+          "id": "netlabel61",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1104,
+            "y": 352
+          },
+          "label": "b"
+        },
+        {
+          "id": "netlabel62",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1104,
+            "y": 336
+          },
+          "label": "a"
+        },
+        {
+          "id": "netlabel63",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1104,
+            "y": 320
+          },
+          "label": "g"
+        },
+        {
+          "id": "netlabel64",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1104,
+            "y": 304
+          },
+          "label": "f"
+        },
+        {
+          "id": "netlabel67",
+          "kind": "netlabel",
+          "pos": {
+            "x": 792,
+            "y": 360
+          },
+          "label": "CARRY2"
+        },
+        {
+          "id": "netlabel68",
+          "kind": "netlabel",
+          "pos": {
+            "x": 792,
+            "y": 344
+          },
+          "label": "QC"
+        },
+        {
+          "id": "netlabel69",
+          "kind": "netlabel",
+          "pos": {
+            "x": 800,
+            "y": 168
+          },
+          "label": "D2"
+        },
+        {
+          "id": "netlabel70",
+          "kind": "netlabel",
+          "pos": {
+            "x": 800,
+            "y": 152
+          },
+          "label": "QC"
+        },
+        {
+          "id": "netlabel71",
+          "kind": "netlabel",
+          "pos": {
+            "x": 800,
+            "y": 136
+          },
+          "label": "CARRY2"
+        },
+        {
+          "id": "netlabel72",
+          "kind": "netlabel",
+          "pos": {
+            "x": 480,
+            "y": 304
+          },
+          "label": "RST_N"
+        },
+        {
+          "id": "netlabel73",
+          "kind": "netlabel",
+          "pos": {
+            "x": 480,
+            "y": 320
+          },
+          "label": "D3"
+        },
+        {
+          "id": "netlabel74",
+          "kind": "netlabel",
+          "pos": {
+            "x": 480,
+            "y": 336
+          },
+          "label": "CLK"
+        },
+        {
+          "id": "netlabel75",
+          "kind": "netlabel",
+          "pos": {
+            "x": 480,
+            "y": 352
+          },
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel76",
+          "kind": "netlabel",
+          "pos": {
+            "x": 480,
+            "y": 368
+          },
+          "label": "QD"
+        },
+        {
+          "id": "netlabel77",
+          "kind": "netlabel",
+          "pos": {
+            "x": 480,
+            "y": 160
+          },
+          "label": "QB"
+        },
+        {
+          "id": "netlabel78",
+          "kind": "netlabel",
+          "pos": {
+            "x": 480,
+            "y": 144
+          },
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel79",
+          "kind": "netlabel",
+          "pos": {
+            "x": 480,
+            "y": 128
+          },
+          "label": "CLK"
+        },
+        {
+          "id": "netlabel80",
+          "kind": "netlabel",
+          "pos": {
+            "x": 480,
+            "y": 112
+          },
+          "label": "D1"
+        },
+        {
+          "id": "netlabel81",
+          "kind": "netlabel",
+          "pos": {
+            "x": 480,
+            "y": 96
+          },
+          "label": "RST_N"
+        },
+        {
+          "id": "netlabel82",
+          "kind": "netlabel",
+          "pos": {
+            "x": 480,
+            "y": 80
+          },
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel83",
+          "kind": "netlabel",
+          "pos": {
+            "x": 480,
+            "y": 288
+          },
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel84",
+          "kind": "netlabel",
+          "pos": {
+            "x": 800,
+            "y": 72
+          },
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel85",
+          "kind": "netlabel",
+          "pos": {
+            "x": 792,
+            "y": 280
+          },
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel86",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1104,
+            "y": 288
+          },
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel87",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1128,
+            "y": 72
+          },
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel88",
+          "kind": "netlabel",
+          "pos": {
+            "x": 256,
+            "y": 80
+          },
+          "rot": 180,
+          "label": "RST_N"
+        },
+        {
+          "id": "netlabel89",
+          "kind": "netlabel",
+          "pos": {
+            "x": 280,
+            "y": 96
+          },
+          "rot": 180,
+          "label": "D0"
+        },
+        {
+          "id": "netlabel90",
+          "kind": "netlabel",
+          "pos": {
+            "x": 272,
+            "y": 112
+          },
+          "rot": 180,
+          "label": "CLK"
+        },
+        {
+          "id": "netlabel91",
+          "kind": "netlabel",
+          "pos": {
+            "x": 272,
+            "y": 128
+          },
+          "rot": 180,
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel92",
+          "kind": "netlabel",
+          "pos": {
+            "x": 280,
+            "y": 144
+          },
+          "rot": 180,
+          "label": "QA"
+        },
+        {
+          "id": "netlabel94",
+          "kind": "netlabel",
+          "pos": {
+            "x": 272,
+            "y": 176
+          },
+          "rot": 180,
+          "label": "GND"
+        },
+        {
+          "id": "netlabel95",
+          "kind": "netlabel",
+          "pos": {
+            "x": 256,
+            "y": 288
+          },
+          "rot": 180,
+          "label": "RST_N"
+        },
+        {
+          "id": "netlabel96",
+          "kind": "netlabel",
+          "pos": {
+            "x": 280,
+            "y": 304
+          },
+          "rot": 180,
+          "label": "D2"
+        },
+        {
+          "id": "netlabel97",
+          "kind": "netlabel",
+          "pos": {
+            "x": 272,
+            "y": 320
+          },
+          "rot": 180,
+          "label": "CLK"
+        },
+        {
+          "id": "netlabel98",
+          "kind": "netlabel",
+          "pos": {
+            "x": 272,
+            "y": 336
+          },
+          "rot": 180,
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel99",
+          "kind": "netlabel",
+          "pos": {
+            "x": 280,
+            "y": 352
+          },
+          "rot": 180,
+          "label": "QC"
+        },
+        {
+          "id": "netlabel100",
+          "kind": "netlabel",
+          "pos": {
+            "x": 272,
+            "y": 384
+          },
+          "rot": 180,
+          "label": "GND"
+        },
+        {
+          "id": "netlabel101",
+          "kind": "netlabel",
+          "pos": {
+            "x": 576,
+            "y": 72
+          },
+          "rot": 180,
+          "label": "QA"
+        },
+        {
+          "id": "netlabel102",
+          "kind": "netlabel",
+          "pos": {
+            "x": 576,
+            "y": 88
+          },
+          "rot": 180,
+          "label": "UP"
+        },
+        {
+          "id": "netlabel103",
+          "kind": "netlabel",
+          "pos": {
+            "x": 576,
+            "y": 104
+          },
+          "rot": 180,
+          "label": "D0"
+        },
+        {
+          "id": "netlabel104",
+          "kind": "netlabel",
+          "pos": {
+            "x": 576,
+            "y": 120
+          },
+          "rot": 180,
+          "label": "QB"
+        },
+        {
+          "id": "netlabel105",
+          "kind": "netlabel",
+          "pos": {
+            "x": 544,
+            "y": 136
+          },
+          "rot": 180,
+          "label": "CARRY1"
+        },
+        {
+          "id": "netlabel106",
+          "kind": "netlabel",
+          "pos": {
+            "x": 544,
+            "y": 152
+          },
+          "rot": 180,
+          "label": "D1_RAW"
+        },
+        {
+          "id": "netlabel107",
+          "kind": "netlabel",
+          "pos": {
+            "x": 568,
+            "y": 168
+          },
+          "rot": 180,
+          "label": "GND"
+        },
+        {
+          "id": "netlabel108",
+          "kind": "netlabel",
+          "pos": {
+            "x": 592,
+            "y": 280
+          },
+          "rot": 180,
+          "label": "UP"
+        },
+        {
+          "id": "netlabel109",
+          "kind": "netlabel",
+          "pos": {
+            "x": 592,
+            "y": 296
+          },
+          "rot": 180,
+          "label": "QA"
+        },
+        {
+          "id": "netlabel110",
+          "kind": "netlabel",
+          "pos": {
+            "x": 560,
+            "y": 312
+          },
+          "rot": 180,
+          "label": "CARRY1"
+        },
+        {
+          "id": "netlabel111",
+          "kind": "netlabel",
+          "pos": {
+            "x": 560,
+            "y": 328
+          },
+          "rot": 180,
+          "label": "CARRY1"
+        },
+        {
+          "id": "netlabel112",
+          "kind": "netlabel",
+          "pos": {
+            "x": 592,
+            "y": 344
+          },
+          "rot": 180,
+          "label": "QB"
+        },
+        {
+          "id": "netlabel115",
+          "kind": "netlabel",
+          "pos": {
+            "x": 560,
+            "y": 360
+          },
+          "rot": 180,
+          "label": "CARRY2"
+        },
+        {
+          "id": "netlabel116",
+          "kind": "netlabel",
+          "pos": {
+            "x": 584,
+            "y": 376
+          },
+          "rot": 180,
+          "label": "GND"
+        },
+        {
+          "id": "netlabel117",
+          "kind": "netlabel",
+          "pos": {
+            "x": 912,
+            "y": 72
+          },
+          "rot": 180,
+          "label": "UP"
+        },
+        {
+          "id": "netlabel119",
+          "kind": "netlabel",
+          "pos": {
+            "x": 904,
+            "y": 104
+          },
+          "rot": 180,
+          "label": "T_N"
+        },
+        {
+          "id": "netlabel120",
+          "kind": "netlabel",
+          "pos": {
+            "x": 904,
+            "y": 168
+          },
+          "rot": 180,
+          "label": "GND"
+        },
+        {
+          "id": "netlabel121",
+          "kind": "netlabel",
+          "pos": {
+            "x": 88,
+            "y": -8
+          },
+          "rot": 180,
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel122",
+          "kind": "netlabel",
+          "pos": {
+            "x": 240,
+            "y": -56
+          },
+          "rot": 180,
+          "label": "GND"
+        },
+        {
+          "id": "netlabel124",
+          "kind": "netlabel",
+          "pos": {
+            "x": 152,
+            "y": 200
+          },
+          "label": "RST_N"
+        },
+        {
+          "id": "netlabel125",
+          "kind": "netlabel",
+          "pos": {
+            "x": 152,
+            "y": 248
+          },
+          "label": "UP"
+        },
+        {
+          "id": "netlabel127",
+          "kind": "netlabel",
+          "pos": {
+            "x": 152,
+            "y": 384
+          },
+          "label": "CLEAR"
+        },
+        {
+          "id": "netlabel131",
+          "kind": "netlabel",
+          "pos": {
+            "x": 888,
+            "y": 288
+          },
+          "rot": 180,
+          "label": "QB"
+        },
+        {
+          "id": "netlabel132",
+          "kind": "netlabel",
+          "pos": {
+            "x": 888,
+            "y": 304
+          },
+          "rot": 180,
+          "label": "QC"
+        },
+        {
+          "id": "netlabel133",
+          "kind": "netlabel",
+          "pos": {
+            "x": 880,
+            "y": 320
+          },
+          "rot": 180,
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel134",
+          "kind": "netlabel",
+          "pos": {
+            "x": 880,
+            "y": 336
+          },
+          "rot": 180,
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel135",
+          "kind": "netlabel",
+          "pos": {
+            "x": 880,
+            "y": 352
+          },
+          "rot": 180,
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel136",
+          "kind": "netlabel",
+          "pos": {
+            "x": 888,
+            "y": 368
+          },
+          "rot": 180,
+          "label": "QD"
+        },
+        {
+          "id": "netlabel137",
+          "kind": "netlabel",
+          "pos": {
+            "x": 888,
+            "y": 384
+          },
+          "rot": 180,
+          "label": "QA"
+        },
+        {
+          "id": "netlabel138",
+          "kind": "netlabel",
+          "pos": {
+            "x": 880,
+            "y": 400
+          },
+          "rot": 180,
+          "label": "GND"
+        },
+        {
+          "id": "netlabel139",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1312,
+            "y": 16
+          },
+          "rot": 180,
+          "label": "QA"
+        },
+        {
+          "id": "netlabel140",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1304,
+            "y": 64
+          },
+          "rot": 180,
+          "label": "QB"
+        },
+        {
+          "id": "netlabel141",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1296,
+            "y": 112
+          },
+          "rot": 180,
+          "label": "QC"
+        },
+        {
+          "id": "netlabel142",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1320,
+            "y": 160
+          },
+          "rot": 180,
+          "label": "QD"
+        },
+        {
+          "id": "netlabel143",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1328,
+            "y": 208
+          },
+          "rot": 180,
+          "label": "a"
+        },
+        {
+          "id": "netlabel144",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1328,
+            "y": 256
+          },
+          "rot": 180,
+          "label": "b"
+        },
+        {
+          "id": "netlabel145",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1328,
+            "y": 304
+          },
+          "rot": 180,
+          "label": "c"
+        },
+        {
+          "id": "netlabel146",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1328,
+            "y": 352
+          },
+          "rot": 180,
+          "label": "d"
+        },
+        {
+          "id": "netlabel147",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1328,
+            "y": 400
+          },
+          "rot": 180,
+          "label": "e"
+        },
+        {
+          "id": "netlabel148",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1328,
+            "y": 448
+          },
+          "rot": 180,
+          "label": "f"
+        },
+        {
+          "id": "netlabel149",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1328,
+            "y": 496
+          },
+          "rot": 180,
+          "label": "g"
+        },
+        {
+          "id": "pullup1",
+          "kind": "pullup",
+          "pos": {
+            "x": 1232,
+            "y": 320
+          },
+          "rot": 180
+        },
+        {
+          "id": "pullup2",
+          "kind": "pullup",
+          "pos": {
+            "x": 1216,
+            "y": 328
+          },
+          "rot": 180
+        },
+        {
+          "id": "pullup3",
+          "kind": "pullup",
+          "pos": {
+            "x": 1200,
+            "y": 344
+          },
+          "rot": 180
+        },
+        {
+          "id": "pullup4",
+          "kind": "pullup",
+          "pos": {
+            "x": 1184,
+            "y": 360
+          },
+          "rot": 180
+        },
+        {
+          "id": "pullup5",
+          "kind": "pullup",
+          "pos": {
+            "x": 1168,
+            "y": 376
+          },
+          "rot": 180
+        },
+        {
+          "id": "pullup6",
+          "kind": "pullup",
+          "pos": {
+            "x": 1152,
+            "y": 392
+          },
+          "rot": 180
+        },
+        {
+          "id": "pullup7",
+          "kind": "pullup",
+          "pos": {
+            "x": 1136,
+            "y": 408
+          },
+          "rot": 180
+        },
+        {
+          "id": "netlabel153",
+          "kind": "netlabel",
+          "pos": {
+            "x": 160,
+            "y": 152
+          },
+          "label": "CLK"
+        },
+        {
+          "id": "netlabel154",
+          "kind": "netlabel",
+          "pos": {
+            "x": 800,
+            "y": 104
+          },
+          "label": "QD"
+        },
+        {
+          "id": "netlabel155",
+          "kind": "netlabel",
+          "pos": {
+            "x": 800,
+            "y": 88
+          },
+          "label": "CARRY3"
+        },
+        {
+          "id": "netlabel156",
+          "kind": "netlabel",
+          "pos": {
+            "x": 800,
+            "y": 120
+          },
+          "label": "D3_RAW"
+        },
+        {
+          "id": "netlabel157",
+          "kind": "netlabel",
+          "pos": {
+            "x": 792,
+            "y": 376
+          },
+          "label": "CARRY3"
+        },
+        {
+          "id": "74LS082",
+          "kind": "chip",
+          "defId": "74LS08",
+          "pos": {
+            "x": 656,
+            "y": 272
+          }
+        },
+        {
+          "id": "74LS083",
+          "kind": "chip",
+          "defId": "74LS08",
+          "pos": {
+            "x": 656,
+            "y": 472
+          }
+        },
+        {
+          "id": "netlabel158",
+          "kind": "netlabel",
+          "pos": {
+            "x": 784,
+            "y": 480
+          },
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel159",
+          "kind": "netlabel",
+          "pos": {
+            "x": 576,
+            "y": 576
+          },
+          "rot": 180,
+          "label": "GND"
+        },
+        {
+          "id": "netlabel160",
+          "kind": "netlabel",
+          "pos": {
+            "x": 552,
+            "y": 480
+          },
+          "rot": 180,
+          "label": "D1_RAW"
+        },
+        {
+          "id": "netlabel161",
+          "kind": "netlabel",
+          "pos": {
+            "x": 576,
+            "y": 496
+          },
+          "rot": 180,
+          "label": "T_N"
+        },
+        {
+          "id": "netlabel162",
+          "kind": "netlabel",
+          "pos": {
+            "x": 584,
+            "y": 512
+          },
+          "rot": 180,
+          "label": "D1"
+        },
+        {
+          "id": "netlabel163",
+          "kind": "netlabel",
+          "pos": {
+            "x": 552,
+            "y": 528
+          },
+          "rot": 180,
+          "label": "D3_RAW"
+        },
+        {
+          "id": "netlabel164",
+          "kind": "netlabel",
+          "pos": {
+            "x": 576,
+            "y": 544
+          },
+          "rot": 180,
+          "label": "T_N"
+        },
+        {
+          "id": "netlabel165",
+          "kind": "netlabel",
+          "pos": {
+            "x": 584,
+            "y": 560
+          },
+          "rot": 180,
+          "label": "D3"
+        },
+        {
+          "id": "inport1",
+          "kind": "inport",
+          "pos": {
+            "x": 48,
+            "y": 424
+          },
+          "params": {
+            "width": 1,
+            "pinView": ""
+          },
+          "label": "NINE"
+        },
+        {
+          "id": "netlabel166",
+          "kind": "netlabel",
+          "pos": {
+            "x": 792,
+            "y": 296
+          },
+          "label": "GND"
+        },
+        {
+          "id": "netlabel167",
+          "kind": "netlabel",
+          "pos": {
+            "x": 144,
+            "y": 424
+          },
+          "label": "NINE"
+        },
+        {
+          "id": "netlabel168",
+          "kind": "netlabel",
+          "pos": {
+            "x": 896,
+            "y": 88
+          },
+          "rot": 180,
+          "label": "NINE"
+        }
+      ],
+      "wires": [
+        {
+          "id": "w227",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel58",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u12",
+            "pin": "e"
+          },
+          "points": []
+        },
+        {
+          "id": "w228",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel59",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u12",
+            "pin": "d"
+          },
+          "points": []
+        },
+        {
+          "id": "w229",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel60",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u12",
+            "pin": "c"
+          },
+          "points": []
+        },
+        {
+          "id": "w230",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel61",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u12",
+            "pin": "b"
+          },
+          "points": []
+        },
+        {
+          "id": "w231",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel62",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u12",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w232",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel63",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u12",
+            "pin": "g"
+          },
+          "points": []
+        },
+        {
+          "id": "w233",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel64",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u12",
+            "pin": "f"
+          },
+          "points": []
+        },
+        {
+          "id": "w237",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel69",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS861",
+            "pin": "3Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w238",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel70",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS861",
+            "pin": "3A"
+          },
+          "points": []
+        },
+        {
+          "id": "w239",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel71",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS861",
+            "pin": "3B"
+          },
+          "points": []
+        },
+        {
+          "id": "w240",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel72",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u9",
+            "pin": "/2CLR"
+          },
+          "points": []
+        },
+        {
+          "id": "w241",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel73",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u9",
+            "pin": "2D"
+          },
+          "points": []
+        },
+        {
+          "id": "w242",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel74",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u9",
+            "pin": "2CLK"
+          },
+          "points": []
+        },
+        {
+          "id": "w243",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel75",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u9",
+            "pin": "/2PRE"
+          },
+          "points": []
+        },
+        {
+          "id": "w244",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel76",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u9",
+            "pin": "2Q"
+          },
+          "points": []
+        },
+        {
+          "id": "w245",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel77",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u8",
+            "pin": "2Q"
+          },
+          "points": []
+        },
+        {
+          "id": "w246",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel78",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u8",
+            "pin": "/2PRE"
+          },
+          "points": []
+        },
+        {
+          "id": "w247",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel79",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u8",
+            "pin": "2CLK"
+          },
+          "points": []
+        },
+        {
+          "id": "w248",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel80",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u8",
+            "pin": "2D"
+          },
+          "points": []
+        },
+        {
+          "id": "w249",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel81",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u8",
+            "pin": "/2CLR"
+          },
+          "points": []
+        },
+        {
+          "id": "w250",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel82",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u8",
+            "pin": "VCC"
+          },
+          "points": []
+        },
+        {
+          "id": "w251",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel83",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u9",
+            "pin": "VCC"
+          },
+          "points": []
+        },
+        {
+          "id": "w252",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel84",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS861",
+            "pin": "VCC"
+          },
+          "points": []
+        },
+        {
+          "id": "w254",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel86",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u12",
+            "pin": "VCC"
+          },
+          "points": []
+        },
+        {
+          "id": "w255",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel87",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS001",
+            "pin": "VCC"
+          },
+          "points": []
+        },
+        {
+          "id": "w256",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel88",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u8",
+            "pin": "/1CLR"
+          },
+          "points": []
+        },
+        {
+          "id": "w257",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel89",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u8",
+            "pin": "1D"
+          },
+          "points": []
+        },
+        {
+          "id": "w258",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel90",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u8",
+            "pin": "1CLK"
+          },
+          "points": []
+        },
+        {
+          "id": "w259",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel91",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u8",
+            "pin": "/1PRE"
+          },
+          "points": []
+        },
+        {
+          "id": "w260",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel92",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u8",
+            "pin": "1Q"
+          },
+          "points": []
+        },
+        {
+          "id": "w262",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel94",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u8",
+            "pin": "GND"
+          },
+          "points": []
+        },
+        {
+          "id": "w263",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel95",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u9",
+            "pin": "/1CLR"
+          },
+          "points": []
+        },
+        {
+          "id": "w264",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel96",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u9",
+            "pin": "1D"
+          },
+          "points": []
+        },
+        {
+          "id": "w265",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel97",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u9",
+            "pin": "1CLK"
+          },
+          "points": []
+        },
+        {
+          "id": "w266",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel98",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u9",
+            "pin": "/1PRE"
+          },
+          "points": []
+        },
+        {
+          "id": "w267",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel99",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u9",
+            "pin": "1Q"
+          },
+          "points": []
+        },
+        {
+          "id": "w268",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel100",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u9",
+            "pin": "GND"
+          },
+          "points": []
+        },
+        {
+          "id": "w269",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel101",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS861",
+            "pin": "1A"
+          },
+          "points": []
+        },
+        {
+          "id": "w270",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel102",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS861",
+            "pin": "1B"
+          },
+          "points": []
+        },
+        {
+          "id": "w271",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel103",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS861",
+            "pin": "1Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w272",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel104",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS861",
+            "pin": "2A"
+          },
+          "points": []
+        },
+        {
+          "id": "w273",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel105",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS861",
+            "pin": "2B"
+          },
+          "points": []
+        },
+        {
+          "id": "w274",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel106",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS861",
+            "pin": "2Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w275",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel107",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS861",
+            "pin": "GND"
+          },
+          "points": []
+        },
+        {
+          "id": "w283",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel117",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS001",
+            "pin": "1A"
+          },
+          "points": []
+        },
+        {
+          "id": "w285",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel119",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS001",
+            "pin": "1Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w286",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel120",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS001",
+            "pin": "GND"
+          },
+          "points": []
+        },
+        {
+          "id": "w287",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel121",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "vcc",
+            "pin": "p"
+          },
+          "points": []
+        },
+        {
+          "id": "w288",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel122",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "gnd",
+            "pin": "p"
+          },
+          "points": []
+        },
+        {
+          "id": "w290",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel124",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_RST_N",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w291",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel125",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_UP",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w293",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel127",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_CLEAR",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w299",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel131",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u12",
+            "pin": "A1"
+          },
+          "points": []
+        },
+        {
+          "id": "w300",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel132",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u12",
+            "pin": "A2"
+          },
+          "points": []
+        },
+        {
+          "id": "w301",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel133",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u12",
+            "pin": "/LT"
+          },
+          "points": []
+        },
+        {
+          "id": "w302",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel134",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u12",
+            "pin": "/BI_RBO"
+          },
+          "points": []
+        },
+        {
+          "id": "w303",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel135",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u12",
+            "pin": "/RBI"
+          },
+          "points": []
+        },
+        {
+          "id": "w304",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel136",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u12",
+            "pin": "A3"
+          },
+          "points": []
+        },
+        {
+          "id": "w305",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel137",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u12",
+            "pin": "A0"
+          },
+          "points": []
+        },
+        {
+          "id": "w306",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel138",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "u12",
+            "pin": "GND"
+          },
+          "points": []
+        },
+        {
+          "id": "w307",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel139",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_C0",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w309",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel140",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_C1",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w310",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel141",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_C2",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w311",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel142",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_C3",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w312",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel143",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_a",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w313",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel144",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_b",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w314",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel145",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_c",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w315",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel146",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_d",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w316",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel147",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_e",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w317",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel148",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_f",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w318",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel149",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_g",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w319",
+          "a": {
+            "kind": "pin",
+            "component": "pullup1",
+            "pin": "p"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "netlabel64",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w320",
+          "a": {
+            "kind": "pin",
+            "component": "pullup2",
+            "pin": "p"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "netlabel63",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w321",
+          "a": {
+            "kind": "pin",
+            "component": "pullup3",
+            "pin": "p"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "netlabel62",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w322",
+          "a": {
+            "kind": "pin",
+            "component": "pullup4",
+            "pin": "p"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "netlabel61",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w323",
+          "a": {
+            "kind": "pin",
+            "component": "pullup5",
+            "pin": "p"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "netlabel60",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w324",
+          "a": {
+            "kind": "pin",
+            "component": "pullup6",
+            "pin": "p"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "netlabel59",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w325",
+          "a": {
+            "kind": "pin",
+            "component": "pullup7",
+            "pin": "p"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "netlabel58",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w330",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel153",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_CLK",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w331",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel154",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS861",
+            "pin": "4A"
+          },
+          "points": []
+        },
+        {
+          "id": "w332",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel155",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS861",
+            "pin": "4B"
+          },
+          "points": []
+        },
+        {
+          "id": "w333",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel156",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS861",
+            "pin": "4Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w336",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel157",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "3Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w337",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel67",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "3A"
+          },
+          "points": []
+        },
+        {
+          "id": "w338",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel85",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "VCC"
+          },
+          "points": []
+        },
+        {
+          "id": "w339",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel68",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "3B"
+          },
+          "points": []
+        },
+        {
+          "id": "w340",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel116",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "GND"
+          },
+          "points": []
+        },
+        {
+          "id": "w341",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel115",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "2Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w342",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel111",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "2A"
+          },
+          "points": []
+        },
+        {
+          "id": "w343",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel110",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "1Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w344",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel108",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "1A"
+          },
+          "points": []
+        },
+        {
+          "id": "w345",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel109",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "1B"
+          },
+          "points": []
+        },
+        {
+          "id": "w346",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel112",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "2B"
+          },
+          "points": []
+        },
+        {
+          "id": "w347",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel158",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS083",
+            "pin": "VCC"
+          },
+          "points": []
+        },
+        {
+          "id": "w350",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel159",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS083",
+            "pin": "GND"
+          },
+          "points": []
+        },
+        {
+          "id": "w351",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel160",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS083",
+            "pin": "1A"
+          },
+          "points": []
+        },
+        {
+          "id": "w352",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel161",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS083",
+            "pin": "1B"
+          },
+          "points": []
+        },
+        {
+          "id": "w353",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel162",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS083",
+            "pin": "1Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w354",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel163",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS083",
+            "pin": "2A"
+          },
+          "points": []
+        },
+        {
+          "id": "w355",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel164",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS083",
+            "pin": "2B"
+          },
+          "points": []
+        },
+        {
+          "id": "w356",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel165",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS083",
+            "pin": "2Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w357",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel166",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "4B"
+          },
+          "points": []
+        },
+        {
+          "id": "w358",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel166",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "4A"
+          },
+          "points": []
+        },
+        {
+          "id": "w359",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel167",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "inport1",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w360",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel168",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS001",
+            "pin": "1B"
+          },
+          "points": []
+        }
+      ],
+      "junctions": []
+    },
+    {
+      "format": "lcir.chip",
+      "formatVersion": 8,
+      "id": "logic-stopwatch-inputs",
+      "name": "Stopwatch Inputs",
+      "version": 189,
+      "pins": [
+        {
+          "id": "pin-in_CLK",
+          "name": "CLK",
+          "dir": "in",
+          "width": 1,
+          "role": "clock",
+          "order": 0,
+          "boundComponent": "in_CLK"
+        },
+        {
+          "id": "pin-in_RST_N",
+          "name": "RST_N",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 1,
+          "boundComponent": "in_RST_N"
+        },
+        {
+          "id": "pin-in_START_N",
+          "name": "START_N",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 2,
+          "boundComponent": "in_START_N"
+        },
+        {
+          "id": "pin-out_E_START",
+          "name": "E_START",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 0,
+          "boundComponent": "out_E_START"
+        }
+      ],
+      "components": [
+        {
+          "id": "vcc",
+          "kind": "vcc",
+          "pos": {
+            "x": 8,
+            "y": -8
+          }
+        },
+        {
+          "id": "gnd",
+          "kind": "gnd",
+          "pos": {
+            "x": 128,
+            "y": 24
+          }
+        },
+        {
+          "id": "in_CLK",
+          "kind": "inport",
+          "pos": {
+            "x": 0,
+            "y": 112
+          },
+          "label": "CLK"
+        },
+        {
+          "id": "in_RST_N",
+          "kind": "inport",
+          "pos": {
+            "x": 0,
+            "y": 160
+          },
+          "label": "RST_N",
+          "params": {
+            "width": 1,
+            "pinView": ""
+          }
+        },
+        {
+          "id": "in_START_N",
+          "kind": "inport",
+          "pos": {
+            "x": 0,
+            "y": 208
+          },
+          "label": "START_N"
+        },
+        {
+          "id": "out_E_START",
+          "kind": "outport",
+          "pos": {
+            "x": 784,
+            "y": 152
+          },
+          "label": "E_START"
+        },
+        {
+          "id": "netlabel101",
+          "kind": "netlabel",
+          "pos": {
+            "x": 88,
+            "y": 112
+          },
+          "label": "CLK"
+        },
+        {
+          "id": "netlabel102",
+          "kind": "netlabel",
+          "pos": {
+            "x": 96,
+            "y": 160
+          },
+          "label": "RST_N"
+        },
+        {
+          "id": "netlabel103",
+          "kind": "netlabel",
+          "pos": {
+            "x": 112,
+            "y": 208
+          },
+          "label": "START_N"
+        },
+        {
+          "id": "74LS741",
+          "kind": "chip",
+          "defId": "74LS74",
+          "pos": {
+            "x": 368,
+            "y": 0
+          }
+        },
+        {
+          "id": "74LS021",
+          "kind": "chip",
+          "defId": "74LS02",
+          "pos": {
+            "x": 368,
+            "y": 192
+          }
+        },
+        {
+          "id": "netlabel1",
+          "kind": "netlabel",
+          "pos": {
+            "x": 264,
+            "y": 8
+          },
+          "rot": 180,
+          "label": "RST_N"
+        },
+        {
+          "id": "netlabel2",
+          "kind": "netlabel",
+          "pos": {
+            "x": 288,
+            "y": 24
+          },
+          "rot": 180,
+          "label": "1D"
+        },
+        {
+          "id": "netlabel3",
+          "kind": "netlabel",
+          "pos": {
+            "x": 280,
+            "y": 40
+          },
+          "rot": 180,
+          "label": "CLK"
+        },
+        {
+          "id": "netlabel4",
+          "kind": "netlabel",
+          "pos": {
+            "x": 280,
+            "y": 56
+          },
+          "rot": 180,
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel5",
+          "kind": "netlabel",
+          "pos": {
+            "x": 288,
+            "y": 72
+          },
+          "rot": 180,
+          "label": "1Q"
+        },
+        {
+          "id": "netlabel6",
+          "kind": "netlabel",
+          "pos": {
+            "x": 280,
+            "y": 104
+          },
+          "rot": 180,
+          "label": "GND"
+        },
+        {
+          "id": "netlabel7",
+          "kind": "netlabel",
+          "pos": {
+            "x": 296,
+            "y": 200
+          },
+          "rot": 180,
+          "label": "1D"
+        },
+        {
+          "id": "netlabel8",
+          "kind": "netlabel",
+          "pos": {
+            "x": 256,
+            "y": 216
+          },
+          "rot": 180,
+          "label": "START_N"
+        },
+        {
+          "id": "netlabel9",
+          "kind": "netlabel",
+          "pos": {
+            "x": 256,
+            "y": 232
+          },
+          "rot": 180,
+          "label": "START_N"
+        },
+        {
+          "id": "netlabel10",
+          "kind": "netlabel",
+          "pos": {
+            "x": 256,
+            "y": 248
+          },
+          "rot": 180,
+          "label": "E_START"
+        },
+        {
+          "id": "netlabel11",
+          "kind": "netlabel",
+          "pos": {
+            "x": 296,
+            "y": 264
+          },
+          "rot": 180,
+          "label": "1Q"
+        },
+        {
+          "id": "netlabel12",
+          "kind": "netlabel",
+          "pos": {
+            "x": 296,
+            "y": 280
+          },
+          "rot": 180,
+          "label": "1Q"
+        },
+        {
+          "id": "netlabel13",
+          "kind": "netlabel",
+          "pos": {
+            "x": 288,
+            "y": 296
+          },
+          "rot": 180,
+          "label": "GND"
+        },
+        {
+          "id": "netlabel14",
+          "kind": "netlabel",
+          "pos": {
+            "x": 672,
+            "y": 152
+          },
+          "rot": 180,
+          "label": "E_START"
+        },
+        {
+          "id": "netlabel15",
+          "kind": "netlabel",
+          "pos": {
+            "x": 504,
+            "y": 8
+          },
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel16",
+          "kind": "netlabel",
+          "pos": {
+            "x": 512,
+            "y": 200
+          },
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel17",
+          "kind": "netlabel",
+          "pos": {
+            "x": 32,
+            "y": 40
+          },
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel18",
+          "kind": "netlabel",
+          "pos": {
+            "x": 160,
+            "y": -8
+          },
+          "label": "GND"
+        }
+      ],
+      "wires": [
+        {
+          "id": "w286",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel101",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_CLK",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w287",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel102",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_RST_N",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w288",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel103",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_START_N",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w170",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel1",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS741",
+            "pin": "/1CLR"
+          },
+          "points": []
+        },
+        {
+          "id": "w171",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel2",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS741",
+            "pin": "1D"
+          },
+          "points": []
+        },
+        {
+          "id": "w172",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel3",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS741",
+            "pin": "1CLK"
+          },
+          "points": []
+        },
+        {
+          "id": "w173",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel4",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS741",
+            "pin": "/1PRE"
+          },
+          "points": []
+        },
+        {
+          "id": "w174",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel5",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS741",
+            "pin": "1Q"
+          },
+          "points": []
+        },
+        {
+          "id": "w175",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel6",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS741",
+            "pin": "GND"
+          },
+          "points": []
+        },
+        {
+          "id": "w176",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel7",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS021",
+            "pin": "1Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w177",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel8",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS021",
+            "pin": "1A"
+          },
+          "points": []
+        },
+        {
+          "id": "w178",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel9",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS021",
+            "pin": "1B"
+          },
+          "points": []
+        },
+        {
+          "id": "w179",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel10",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS021",
+            "pin": "2Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w180",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel11",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS021",
+            "pin": "2A"
+          },
+          "points": []
+        },
+        {
+          "id": "w181",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel12",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS021",
+            "pin": "2B"
+          },
+          "points": []
+        },
+        {
+          "id": "w182",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel13",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS021",
+            "pin": "GND"
+          },
+          "points": []
+        },
+        {
+          "id": "w183",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel14",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_E_START",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w184",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel15",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS741",
+            "pin": "VCC"
+          },
+          "points": []
+        },
+        {
+          "id": "w185",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel16",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS021",
+            "pin": "VCC"
+          },
+          "points": []
+        },
+        {
+          "id": "w186",
+          "a": {
+            "kind": "pin",
+            "component": "vcc",
+            "pin": "p"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "netlabel17",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w187",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel18",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "gnd",
+            "pin": "p"
+          },
+          "points": []
+        }
+      ],
+      "junctions": []
+    },
+    {
+      "format": "lcir.chip",
+      "formatVersion": 8,
+      "id": "logic-stopwatch-outputs",
+      "name": "Stopwatch Outputs",
+      "version": 417,
+      "pins": [
+        {
+          "id": "pin-in_R",
+          "name": "R",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 0,
+          "boundComponent": "in_R"
+        },
+        {
+          "id": "pin-in_R_N",
+          "name": "R_N",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 1,
+          "boundComponent": "in_R_N"
+        },
+        {
+          "id": "pin-in_NINE",
+          "name": "NINE",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 2,
+          "boundComponent": "in_NINE"
+        },
+        {
+          "id": "pin-in_NINE_N",
+          "name": "NINE_N",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 3,
+          "boundComponent": "in_NINE_N"
+        },
+        {
+          "id": "pin-in_CLR_N",
+          "name": "CLR_N",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 4,
+          "boundComponent": "in_CLR_N"
+        },
+        {
+          "id": "pin-out_UP",
+          "name": "UP",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 0,
+          "boundComponent": "out_UP"
+        },
+        {
+          "id": "pin-out_DN",
+          "name": "DN",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 1,
+          "boundComponent": "out_DN"
+        },
+        {
+          "id": "pin-out_LOAD",
+          "name": "LOAD",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 2,
+          "boundComponent": "out_LOAD"
+        },
+        {
+          "id": "pin-out_CLEAR",
+          "name": "CLEAR",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 3,
+          "boundComponent": "out_CLEAR"
+        },
+        {
+          "id": "pin-out_RUNNING_N",
+          "name": "RUNNING_N",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 4,
+          "boundComponent": "out_RUNNING_N"
+        },
+        {
+          "id": "pin-out_MAX_N",
+          "name": "MAX_N",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 5,
+          "boundComponent": "out_MAX_N"
+        }
+      ],
+      "components": [
+        {
+          "id": "vcc",
+          "kind": "vcc",
+          "pos": {
+            "x": 16,
+            "y": -72
+          }
+        },
+        {
+          "id": "gnd",
+          "kind": "gnd",
+          "pos": {
+            "x": 144,
+            "y": -32
+          }
+        },
+        {
+          "id": "in_R",
+          "kind": "inport",
+          "pos": {
+            "x": -88,
+            "y": 88
+          },
+          "label": "R"
+        },
+        {
+          "id": "in_R_N",
+          "kind": "inport",
+          "pos": {
+            "x": -88,
+            "y": 136
+          },
+          "label": "R_N"
+        },
+        {
+          "id": "in_NINE",
+          "kind": "inport",
+          "pos": {
+            "x": -88,
+            "y": 184
+          },
+          "label": "NINE"
+        },
+        {
+          "id": "in_NINE_N",
+          "kind": "inport",
+          "pos": {
+            "x": -88,
+            "y": 232
+          },
+          "label": "NINE_N"
+        },
+        {
+          "id": "in_CLR_N",
+          "kind": "inport",
+          "pos": {
+            "x": -88,
+            "y": 280
+          },
+          "label": "CLR_N"
+        },
+        {
+          "id": "out_UP",
+          "kind": "outport",
+          "pos": {
+            "x": 816,
+            "y": 96
+          },
+          "label": "UP"
+        },
+        {
+          "id": "out_DN",
+          "kind": "outport",
+          "pos": {
+            "x": 816,
+            "y": 144
+          },
+          "label": "DN"
+        },
+        {
+          "id": "out_LOAD",
+          "kind": "outport",
+          "pos": {
+            "x": 816,
+            "y": 192
+          },
+          "label": "LOAD"
+        },
+        {
+          "id": "out_CLEAR",
+          "kind": "outport",
+          "pos": {
+            "x": 816,
+            "y": 240
+          },
+          "label": "CLEAR"
+        },
+        {
+          "id": "out_RUNNING_N",
+          "kind": "outport",
+          "pos": {
+            "x": 816,
+            "y": 288
+          },
+          "label": "RUNNING_N"
+        },
+        {
+          "id": "out_MAX_N",
+          "kind": "outport",
+          "pos": {
+            "x": 816,
+            "y": 336
+          },
+          "label": "MAX_N"
+        },
+        {
+          "id": "netlabel64",
+          "kind": "netlabel",
+          "pos": {
+            "x": 112,
+            "y": -64
+          },
+          "rot": 180,
+          "label": "GND"
+        },
+        {
+          "id": "netlabel66",
+          "kind": "netlabel",
+          "pos": {
+            "x": -32,
+            "y": -48
+          },
+          "rot": 180,
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel67",
+          "kind": "netlabel",
+          "pos": {
+            "x": -8,
+            "y": 88
+          },
+          "label": "R"
+        },
+        {
+          "id": "netlabel68",
+          "kind": "netlabel",
+          "pos": {
+            "x": -8,
+            "y": 136
+          },
+          "label": "R_N"
+        },
+        {
+          "id": "netlabel69",
+          "kind": "netlabel",
+          "pos": {
+            "x": 8,
+            "y": 184
+          },
+          "label": "NINE"
+        },
+        {
+          "id": "netlabel70",
+          "kind": "netlabel",
+          "pos": {
+            "x": 24,
+            "y": 232
+          },
+          "label": "NINE_N"
+        },
+        {
+          "id": "74LS021",
+          "kind": "chip",
+          "defId": "74LS02",
+          "pos": {
+            "x": 360,
+            "y": 104
+          }
+        },
+        {
+          "id": "netlabel1",
+          "kind": "netlabel",
+          "pos": {
+            "x": 504,
+            "y": 112
+          },
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel2",
+          "kind": "netlabel",
+          "pos": {
+            "x": 240,
+            "y": 208
+          },
+          "rot": 180,
+          "label": "GND"
+        },
+        {
+          "id": "netlabel4",
+          "kind": "netlabel",
+          "pos": {
+            "x": 720,
+            "y": 240
+          },
+          "rot": 180,
+          "label": "CLR_N"
+        },
+        {
+          "id": "netlabel5",
+          "kind": "netlabel",
+          "pos": {
+            "x": 248,
+            "y": 128
+          },
+          "rot": 180,
+          "label": "R_N"
+        },
+        {
+          "id": "netlabel7",
+          "kind": "netlabel",
+          "pos": {
+            "x": 24,
+            "y": 280
+          },
+          "label": "CLR_N"
+        },
+        {
+          "id": "netlabel8",
+          "kind": "netlabel",
+          "pos": {
+            "x": 248,
+            "y": 144
+          },
+          "rot": 180,
+          "label": "R_N"
+        },
+        {
+          "id": "netlabel9",
+          "kind": "netlabel",
+          "pos": {
+            "x": 224,
+            "y": 176
+          },
+          "rot": 180,
+          "label": "NINE_N"
+        },
+        {
+          "id": "netlabel170",
+          "kind": "netlabel",
+          "pos": {
+            "x": 496,
+            "y": 208
+          },
+          "label": "R_N"
+        },
+        {
+          "id": "netlabel171",
+          "kind": "netlabel",
+          "pos": {
+            "x": 496,
+            "y": 192
+          },
+          "label": "R_N"
+        },
+        {
+          "id": "netlabel172",
+          "kind": "netlabel",
+          "pos": {
+            "x": 496,
+            "y": 176
+          },
+          "label": "UP"
+        },
+        {
+          "id": "netlabel173",
+          "kind": "netlabel",
+          "pos": {
+            "x": 712,
+            "y": 96
+          },
+          "rot": 180,
+          "label": "UP"
+        },
+        {
+          "id": "netlabel186",
+          "kind": "netlabel",
+          "pos": {
+            "x": 704,
+            "y": 336
+          },
+          "rot": 180,
+          "label": "NINE_N"
+        }
+      ],
+      "wires": [
+        {
+          "id": "w231",
+          "a": {
+            "kind": "pin",
+            "component": "gnd",
+            "pin": "p"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "netlabel64",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w233",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel66",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "vcc",
+            "pin": "p"
+          },
+          "points": []
+        },
+        {
+          "id": "w234",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel67",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_R",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w235",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel68",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_R_N",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w236",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel69",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_NINE",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w237",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel70",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_NINE_N",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w173",
+          "a": {
+            "kind": "junction",
+            "junction": "j8"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_UP",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w170",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel1",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS021",
+            "pin": "VCC"
+          },
+          "points": []
+        },
+        {
+          "id": "w171",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel2",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS021",
+            "pin": "GND"
+          },
+          "points": []
+        },
+        {
+          "id": "w173",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel4",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_CLEAR",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w175",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel7",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_CLR_N",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w176",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel5",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS021",
+            "pin": "1A"
+          },
+          "points": []
+        },
+        {
+          "id": "w177",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel8",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS021",
+            "pin": "1B"
+          },
+          "points": []
+        },
+        {
+          "id": "w179",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel9",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS021",
+            "pin": "2A"
+          },
+          "points": []
+        },
+        {
+          "id": "w180",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel9",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS021",
+            "pin": "2B"
+          },
+          "points": []
+        },
+        {
+          "id": "w362",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel171",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS021",
+            "pin": "3B"
+          },
+          "points": []
+        },
+        {
+          "id": "w363",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel170",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS021",
+            "pin": "3A"
+          },
+          "points": []
+        },
+        {
+          "id": "w364",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel172",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS021",
+            "pin": "3Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w365",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel173",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_UP",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w385",
+          "a": {
+            "kind": "pin",
+            "component": "out_RUNNING_N",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS021",
+            "pin": "2Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w392",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel186",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_MAX_N",
+            "pin": "a"
+          },
+          "points": []
+        }
+      ],
+      "junctions": []
+    },
+    {
+      "format": "lcir.chip",
+      "formatVersion": 8,
+      "id": "logic-stopwatch-state",
+      "name": "Stopwatch State",
+      "version": 99,
+      "pins": [
+        {
+          "id": "pin-in_CLK",
+          "name": "CLK",
+          "dir": "in",
+          "width": 1,
+          "role": "clock",
+          "order": 0,
+          "boundComponent": "in_CLK"
+        },
+        {
+          "id": "pin-in_RST_N",
+          "name": "RST_N",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 1,
+          "boundComponent": "in_RST_N"
+        },
+        {
+          "id": "pin-in_E_START",
+          "name": "E_START",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 2,
+          "boundComponent": "in_E_START"
+        },
+        {
+          "id": "pin-in_NINE",
+          "name": "NINE",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 3,
+          "boundComponent": "in_NINE"
+        },
+        {
+          "id": "pin-out_R",
+          "name": "R",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 0,
+          "boundComponent": "out_R"
+        },
+        {
+          "id": "pin-out_R_N",
+          "name": "R_N",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 1,
+          "boundComponent": "out_R_N"
+        }
+      ],
+      "components": [
+        {
+          "id": "vcc",
+          "kind": "vcc",
+          "pos": {
+            "x": 328,
+            "y": -8
+          }
+        },
+        {
+          "id": "gnd",
+          "kind": "gnd",
+          "pos": {
+            "x": 456,
+            "y": 16
+          }
+        },
+        {
+          "id": "in_CLK",
+          "kind": "inport",
+          "pos": {
+            "x": 328,
+            "y": 104
+          },
+          "label": "CLK"
+        },
+        {
+          "id": "in_RST_N",
+          "kind": "inport",
+          "pos": {
+            "x": 328,
+            "y": 152
+          },
+          "label": "RST_N"
+        },
+        {
+          "id": "in_E_START",
+          "kind": "inport",
+          "pos": {
+            "x": 328,
+            "y": 200
+          },
+          "label": "E_START"
+        },
+        {
+          "id": "in_NINE",
+          "kind": "inport",
+          "pos": {
+            "x": 328,
+            "y": 248
+          },
+          "label": "NINE"
+        },
+        {
+          "id": "out_R",
+          "kind": "outport",
+          "pos": {
+            "x": 1144,
+            "y": 144
+          },
+          "label": "R"
+        },
+        {
+          "id": "out_R_N",
+          "kind": "outport",
+          "pos": {
+            "x": 1144,
+            "y": 192
+          },
+          "label": "R_N"
+        },
+        {
+          "id": "74LS001",
+          "kind": "chip",
+          "defId": "74LS00",
+          "pos": {
+            "x": 672,
+            "y": 32
+          }
+        },
+        {
+          "id": "74LS081",
+          "kind": "chip",
+          "defId": "74LS08",
+          "pos": {
+            "x": 672,
+            "y": 232
+          }
+        },
+        {
+          "id": "netlabel35",
+          "kind": "netlabel",
+          "pos": {
+            "x": 552,
+            "y": 40
+          },
+          "rot": 180,
+          "label": "E_START"
+        },
+        {
+          "id": "netlabel36",
+          "kind": "netlabel",
+          "pos": {
+            "x": 592,
+            "y": 56
+          },
+          "rot": 180,
+          "label": "2Y"
+        },
+        {
+          "id": "netlabel37",
+          "kind": "netlabel",
+          "pos": {
+            "x": 592,
+            "y": 72
+          },
+          "rot": 180,
+          "label": "1Y"
+        },
+        {
+          "id": "netlabel38",
+          "kind": "netlabel",
+          "pos": {
+            "x": 568,
+            "y": 88
+          },
+          "rot": 180,
+          "label": "RST_N"
+        },
+        {
+          "id": "netlabel39",
+          "kind": "netlabel",
+          "pos": {
+            "x": 592,
+            "y": 104
+          },
+          "rot": 180,
+          "label": "1Y"
+        },
+        {
+          "id": "netlabel40",
+          "kind": "netlabel",
+          "pos": {
+            "x": 592,
+            "y": 120
+          },
+          "rot": 180,
+          "label": "2Y"
+        },
+        {
+          "id": "netlabel41",
+          "kind": "netlabel",
+          "pos": {
+            "x": 584,
+            "y": 136
+          },
+          "rot": 180,
+          "label": "GND"
+        },
+        {
+          "id": "netlabel42",
+          "kind": "netlabel",
+          "pos": {
+            "x": 600,
+            "y": 240
+          },
+          "rot": 180,
+          "label": "1Y"
+        },
+        {
+          "id": "netlabel43",
+          "kind": "netlabel",
+          "pos": {
+            "x": 592,
+            "y": 256
+          },
+          "rot": 180,
+          "label": "CLK"
+        },
+        {
+          "id": "netlabel44",
+          "kind": "netlabel",
+          "pos": {
+            "x": 608,
+            "y": 272
+          },
+          "rot": 180,
+          "label": "R"
+        },
+        {
+          "id": "netlabel45",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1056,
+            "y": 144
+          },
+          "rot": 180,
+          "label": "R"
+        },
+        {
+          "id": "netlabel46",
+          "kind": "netlabel",
+          "pos": {
+            "x": 800,
+            "y": 104
+          },
+          "label": "1Y"
+        },
+        {
+          "id": "netlabel47",
+          "kind": "netlabel",
+          "pos": {
+            "x": 800,
+            "y": 120
+          },
+          "label": "1Y"
+        },
+        {
+          "id": "netlabel48",
+          "kind": "netlabel",
+          "pos": {
+            "x": 800,
+            "y": 136
+          },
+          "label": "R_N"
+        },
+        {
+          "id": "netlabel49",
+          "kind": "netlabel",
+          "pos": {
+            "x": 1048,
+            "y": 192
+          },
+          "rot": 180,
+          "label": "R_N"
+        },
+        {
+          "id": "netlabel50",
+          "kind": "netlabel",
+          "pos": {
+            "x": 432,
+            "y": 104
+          },
+          "label": "CLK"
+        },
+        {
+          "id": "netlabel51",
+          "kind": "netlabel",
+          "pos": {
+            "x": 432,
+            "y": 152
+          },
+          "label": "RST_N"
+        },
+        {
+          "id": "netlabel52",
+          "kind": "netlabel",
+          "pos": {
+            "x": 440,
+            "y": 200
+          },
+          "label": "E_START"
+        },
+        {
+          "id": "netlabel53",
+          "kind": "netlabel",
+          "pos": {
+            "x": 352,
+            "y": 40
+          },
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel54",
+          "kind": "netlabel",
+          "pos": {
+            "x": 800,
+            "y": 40
+          },
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel55",
+          "kind": "netlabel",
+          "pos": {
+            "x": 800,
+            "y": 240
+          },
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel56",
+          "kind": "netlabel",
+          "pos": {
+            "x": 592,
+            "y": 336
+          },
+          "rot": 180,
+          "label": "GND"
+        },
+        {
+          "id": "netlabel57",
+          "kind": "netlabel",
+          "pos": {
+            "x": 424,
+            "y": -24
+          },
+          "rot": 180,
+          "label": "GND"
+        }
+      ],
+      "wires": [
+        {
+          "id": "w204",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel35",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS001",
+            "pin": "1A"
+          },
+          "points": []
+        },
+        {
+          "id": "w205",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel36",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS001",
+            "pin": "1B"
+          },
+          "points": []
+        },
+        {
+          "id": "w206",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel37",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS001",
+            "pin": "1Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w207",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel38",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS001",
+            "pin": "2A"
+          },
+          "points": []
+        },
+        {
+          "id": "w208",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel39",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS001",
+            "pin": "2B"
+          },
+          "points": []
+        },
+        {
+          "id": "w209",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel40",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS001",
+            "pin": "2Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w210",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel41",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS001",
+            "pin": "GND"
+          },
+          "points": []
+        },
+        {
+          "id": "w211",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel42",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS081",
+            "pin": "1A"
+          },
+          "points": []
+        },
+        {
+          "id": "w212",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel43",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS081",
+            "pin": "1B"
+          },
+          "points": []
+        },
+        {
+          "id": "w213",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel44",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS081",
+            "pin": "1Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w214",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel45",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_R",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w215",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel46",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS001",
+            "pin": "3A"
+          },
+          "points": []
+        },
+        {
+          "id": "w216",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel47",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS001",
+            "pin": "3B"
+          },
+          "points": []
+        },
+        {
+          "id": "w217",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel48",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS001",
+            "pin": "3Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w218",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel49",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_R_N",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w219",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel50",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_CLK",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w220",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel51",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_RST_N",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w221",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel52",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_E_START",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w222",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel53",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "vcc",
+            "pin": "p"
+          },
+          "points": []
+        },
+        {
+          "id": "w223",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel54",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS001",
+            "pin": "VCC"
+          },
+          "points": []
+        },
+        {
+          "id": "w224",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel55",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS081",
+            "pin": "VCC"
+          },
+          "points": []
+        },
+        {
+          "id": "w225",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel56",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS081",
+            "pin": "GND"
+          },
+          "points": []
+        },
+        {
+          "id": "w226",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel57",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "gnd",
+            "pin": "p"
+          },
+          "points": []
+        }
+      ],
+      "junctions": []
+    },
+    {
+      "format": "lcir.chip",
+      "formatVersion": 8,
+      "id": "logic-stopwatch-status",
+      "name": "Stopwatch Status",
+      "version": 130,
+      "pins": [
+        {
+          "id": "pin-in_C3",
+          "name": "C3",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 0,
+          "boundComponent": "in_C3"
+        },
+        {
+          "id": "pin-in_C2",
+          "name": "C2",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 1,
+          "boundComponent": "in_C2"
+        },
+        {
+          "id": "pin-in_C1",
+          "name": "C1",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 2,
+          "boundComponent": "in_C1"
+        },
+        {
+          "id": "pin-in_C0",
+          "name": "C0",
+          "dir": "in",
+          "width": 1,
+          "role": "data",
+          "order": 3,
+          "boundComponent": "in_C0"
+        },
+        {
+          "id": "pin-out_NINE_N",
+          "name": "NINE_N",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 0,
+          "boundComponent": "out_NINE_N"
+        },
+        {
+          "id": "pin-out_NINE",
+          "name": "NINE",
+          "dir": "out",
+          "width": 1,
+          "role": "data",
+          "order": 1,
+          "boundComponent": "out_NINE"
+        }
+      ],
+      "components": [
+        {
+          "id": "vcc",
+          "kind": "vcc",
+          "pos": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        {
+          "id": "gnd",
+          "kind": "gnd",
+          "pos": {
+            "x": 128,
+            "y": 24
+          }
+        },
+        {
+          "id": "in_C3",
+          "kind": "inport",
+          "pos": {
+            "x": 0,
+            "y": 112
+          },
+          "label": "C3"
+        },
+        {
+          "id": "in_C2",
+          "kind": "inport",
+          "pos": {
+            "x": 0,
+            "y": 160
+          },
+          "label": "C2"
+        },
+        {
+          "id": "in_C1",
+          "kind": "inport",
+          "pos": {
+            "x": 0,
+            "y": 208
+          },
+          "label": "C1"
+        },
+        {
+          "id": "in_C0",
+          "kind": "inport",
+          "pos": {
+            "x": 0,
+            "y": 256
+          },
+          "label": "C0"
+        },
+        {
+          "id": "out_NINE_N",
+          "kind": "outport",
+          "pos": {
+            "x": 720,
+            "y": 112
+          },
+          "label": "NINE_N"
+        },
+        {
+          "id": "out_NINE",
+          "kind": "outport",
+          "pos": {
+            "x": 720,
+            "y": 160
+          },
+          "label": "NINE",
+          "params": {
+            "width": 1,
+            "pinView": ""
+          }
+        },
+        {
+          "id": "74LS082",
+          "kind": "chip",
+          "defId": "74LS08",
+          "pos": {
+            "x": 320,
+            "y": 16
+          }
+        },
+        {
+          "id": "74LS002",
+          "kind": "chip",
+          "defId": "74LS00",
+          "pos": {
+            "x": 320,
+            "y": 232
+          }
+        },
+        {
+          "id": "netlabel19",
+          "kind": "netlabel",
+          "pos": {
+            "x": 80,
+            "y": 112
+          },
+          "label": "QD"
+        },
+        {
+          "id": "netlabel20",
+          "kind": "netlabel",
+          "pos": {
+            "x": 80,
+            "y": 256
+          },
+          "label": "QA"
+        },
+        {
+          "id": "netlabel21",
+          "kind": "netlabel",
+          "pos": {
+            "x": 240,
+            "y": 24
+          },
+          "rot": 180,
+          "label": "QD"
+        },
+        {
+          "id": "netlabel22",
+          "kind": "netlabel",
+          "pos": {
+            "x": 240,
+            "y": 40
+          },
+          "rot": 180,
+          "label": "QA"
+        },
+        {
+          "id": "netlabel23",
+          "kind": "netlabel",
+          "pos": {
+            "x": 248,
+            "y": 56
+          },
+          "rot": 180,
+          "label": "P"
+        },
+        {
+          "id": "netlabel24",
+          "kind": "netlabel",
+          "pos": {
+            "x": -48,
+            "y": 48
+          },
+          "rot": 180,
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel25",
+          "kind": "netlabel",
+          "pos": {
+            "x": 80,
+            "y": -8
+          },
+          "rot": 180,
+          "label": "GND"
+        },
+        {
+          "id": "netlabel26",
+          "kind": "netlabel",
+          "pos": {
+            "x": 240,
+            "y": 120
+          },
+          "rot": 180,
+          "label": "GND"
+        },
+        {
+          "id": "netlabel27",
+          "kind": "netlabel",
+          "pos": {
+            "x": 224,
+            "y": 240
+          },
+          "rot": 180,
+          "label": "NINE"
+        },
+        {
+          "id": "netlabel28",
+          "kind": "netlabel",
+          "pos": {
+            "x": 224,
+            "y": 256
+          },
+          "rot": 180,
+          "label": "NINE"
+        },
+        {
+          "id": "netlabel29",
+          "kind": "netlabel",
+          "pos": {
+            "x": 208,
+            "y": 272
+          },
+          "rot": 180,
+          "label": "NINE_N"
+        },
+        {
+          "id": "netlabel30",
+          "kind": "netlabel",
+          "pos": {
+            "x": 624,
+            "y": 160
+          },
+          "rot": 180,
+          "label": "NINE"
+        },
+        {
+          "id": "netlabel31",
+          "kind": "netlabel",
+          "pos": {
+            "x": 592,
+            "y": 112
+          },
+          "rot": 180,
+          "label": "NINE_N"
+        },
+        {
+          "id": "netlabel32",
+          "kind": "netlabel",
+          "pos": {
+            "x": 240,
+            "y": 336
+          },
+          "rot": 180,
+          "label": "GND"
+        },
+        {
+          "id": "netlabel33",
+          "kind": "netlabel",
+          "pos": {
+            "x": 472,
+            "y": 240
+          },
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel34",
+          "kind": "netlabel",
+          "pos": {
+            "x": 472,
+            "y": 24
+          },
+          "label": "VCC"
+        },
+        {
+          "id": "netlabel174",
+          "kind": "netlabel",
+          "pos": {
+            "x": 224,
+            "y": 72
+          },
+          "rot": 180,
+          "label": "QB_N"
+        },
+        {
+          "id": "netlabel175",
+          "kind": "netlabel",
+          "pos": {
+            "x": 224,
+            "y": 88
+          },
+          "rot": 180,
+          "label": "QC_N"
+        },
+        {
+          "id": "netlabel176",
+          "kind": "netlabel",
+          "pos": {
+            "x": 248,
+            "y": 104
+          },
+          "rot": 180,
+          "label": "S"
+        },
+        {
+          "id": "netlabel177",
+          "kind": "netlabel",
+          "pos": {
+            "x": 464,
+            "y": 104
+          },
+          "label": "P"
+        },
+        {
+          "id": "netlabel178",
+          "kind": "netlabel",
+          "pos": {
+            "x": 464,
+            "y": 88
+          },
+          "label": "S"
+        },
+        {
+          "id": "netlabel179",
+          "kind": "netlabel",
+          "pos": {
+            "x": 464,
+            "y": 120
+          },
+          "label": "NINE"
+        },
+        {
+          "id": "netlabel180",
+          "kind": "netlabel",
+          "pos": {
+            "x": 240,
+            "y": 288
+          },
+          "rot": 180,
+          "label": "QB"
+        },
+        {
+          "id": "netlabel181",
+          "kind": "netlabel",
+          "pos": {
+            "x": 224,
+            "y": 320
+          },
+          "rot": 180,
+          "label": "QB_N"
+        },
+        {
+          "id": "netlabel182",
+          "kind": "netlabel",
+          "pos": {
+            "x": 472,
+            "y": 312
+          },
+          "label": "QC"
+        },
+        {
+          "id": "netlabel183",
+          "kind": "netlabel",
+          "pos": {
+            "x": 472,
+            "y": 336
+          },
+          "label": "QC_N"
+        },
+        {
+          "id": "netlabel184",
+          "kind": "netlabel",
+          "pos": {
+            "x": 80,
+            "y": 208
+          },
+          "label": "QB"
+        },
+        {
+          "id": "netlabel185",
+          "kind": "netlabel",
+          "pos": {
+            "x": 80,
+            "y": 160
+          },
+          "label": "QC"
+        }
+      ],
+      "wires": [
+        {
+          "id": "w188",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel19",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_C3",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w189",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel20",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_C0",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w190",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel21",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "1A"
+          },
+          "points": []
+        },
+        {
+          "id": "w191",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel22",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "1B"
+          },
+          "points": []
+        },
+        {
+          "id": "w192",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel23",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "1Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w193",
+          "a": {
+            "kind": "pin",
+            "component": "vcc",
+            "pin": "p"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "netlabel24",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w194",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel25",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "gnd",
+            "pin": "p"
+          },
+          "points": []
+        },
+        {
+          "id": "w195",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel26",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "GND"
+          },
+          "points": []
+        },
+        {
+          "id": "w196",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel27",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS002",
+            "pin": "1A"
+          },
+          "points": []
+        },
+        {
+          "id": "w197",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel28",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS002",
+            "pin": "1B"
+          },
+          "points": []
+        },
+        {
+          "id": "w198",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel29",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS002",
+            "pin": "1Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w199",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel30",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_NINE",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w200",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel31",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "out_NINE_N",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w201",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel32",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS002",
+            "pin": "GND"
+          },
+          "points": []
+        },
+        {
+          "id": "w202",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel33",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS002",
+            "pin": "VCC"
+          },
+          "points": []
+        },
+        {
+          "id": "w203",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel34",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "VCC"
+          },
+          "points": []
+        },
+        {
+          "id": "w368",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel174",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "2A"
+          },
+          "points": []
+        },
+        {
+          "id": "w369",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel175",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "2B"
+          },
+          "points": []
+        },
+        {
+          "id": "w370",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel176",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "2Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w371",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel177",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "3A"
+          },
+          "points": []
+        },
+        {
+          "id": "w372",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel178",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "3B"
+          },
+          "points": []
+        },
+        {
+          "id": "w373",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel179",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS082",
+            "pin": "3Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w374",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel180",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS002",
+            "pin": "2A"
+          },
+          "points": []
+        },
+        {
+          "id": "w375",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel180",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS002",
+            "pin": "2B"
+          },
+          "points": []
+        },
+        {
+          "id": "w376",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel181",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS002",
+            "pin": "2Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w377",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel182",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS002",
+            "pin": "3A"
+          },
+          "points": []
+        },
+        {
+          "id": "w378",
+          "a": {
+            "kind": "pin",
+            "component": "74LS002",
+            "pin": "3B"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "netlabel182",
+            "pin": "a"
+          },
+          "points": []
+        },
+        {
+          "id": "w379",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel183",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "74LS002",
+            "pin": "3Y"
+          },
+          "points": []
+        },
+        {
+          "id": "w380",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel184",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_C1",
+            "pin": "y"
+          },
+          "points": []
+        },
+        {
+          "id": "w381",
+          "a": {
+            "kind": "pin",
+            "component": "netlabel185",
+            "pin": "a"
+          },
+          "b": {
+            "kind": "pin",
+            "component": "in_C2",
+            "pin": "y"
+          },
+          "points": []
+        }
+      ],
+      "junctions": []
+    }
+  ]
+}
